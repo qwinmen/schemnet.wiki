@@ -1,1 +1,6 @@
 Welcome to the schemnet wiki!
+* **Схемы устройств:**
+1. Сетевой фильтр ([filter_cub](../tree/master/filter_cub)).</br>
+2. Антенна для 4G модема ([antenna_lte](../tree/master/antenna_lte)).</br>
+3. Транзисторный включатель-выключатель малой нагрузки ([transistor_swich](../tree/master/transistor_swich)).</br>
+4. Управление дренажным насосом через arduino и реле ([WoterPumpController](../tree/master/WoterPumpController)).</br>
