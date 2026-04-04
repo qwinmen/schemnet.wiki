@@ -6,6 +6,6 @@ Welcome to the schemnet wiki!
 4. [Управление дренажным насосом через arduino и реле](https://github.com/qwinmen/schemnet/wiki/5.-Управление-дренажным-насосом-через-arduino-и-реле) ([WoterPumpController](../tree/master/WoterPumpController)).</br>
 5. [Управление скважинным насосом через esp12 и твердотельное реле SSR](https://github.com/qwinmen/schemnet/wiki/6.-Управление-скважинным-насосом-через-esp12-и-твердотельное-реле-SSR) ([WoterMotorControllerDelegate](../tree/master/WoterMotorControllerDelegate)).</br>
 6. [Onion Omega2 добавляю sd card holder](https://github.com/qwinmen/schemnet/wiki/7.-Onion-Omega2-добавляю-sd-card-holder) ([OnionOmega2SdHolder](../tree/master/OnionOmega2SdHolder)).</br>
-7. [Переделка лазерного дальномера KRAFTOOL LD-40 на аккумулятор li-18650](https://github.com/qwinmen/schemnet/wiki/7.-Onion-Omega2-добавляю-sd-card-holder) ([OnionOmega2SdHolder](../tree/master/OnionOmega2SdHolder)).</br>
+7. [Переделка лазерного дальномера KRAFTOOL LD-40 на аккумулятор li-18650](https://github.com/qwinmen/schemnet/wiki/7.-Onion-Omega2-добавляю-sd-card-holder) ([ld40to18650](../tree/master/ld40to18650)).</br>
 
 
